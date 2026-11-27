@@ -1,0 +1,112 @@
+ body {
+    margin: 0;
+ }
+ img{
+    max-width: 100%;
+ }
+ nav{
+    background-image: url(download.jpg);
+    background-size: cover;
+    background-repeat: none;
+    color: white;
+    padding-bottom: 500px;
+    position: relative;
+ }
+ nav h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate( -50%,-50%);
+    font-size: 50px;
+ }
+ .container{
+    max-width: 90%;
+    margin: 0 auto;
+ }
+.flex{
+    display: flex;
+}
+.navbar .flex {
+    justify-content: space-between;
+    align-items: center;
+}
+.menu ul li{
+    display: inline;
+    margin-left: 10px;
+}
+
+.about .container {
+  display: flex;
+  align-items: flex-start; 
+  gap: 50px; 
+}
+
+.about-img img {
+  width: 300px; 
+  height: auto;
+}
+
+.yanto {
+   display: flex;
+   gap: 70px;
+   text-decoration: underline;
+   font-size: 30px;
+   
+   justify-content: space-around;
+}
+
+.yanto h4 {
+   color: red;
+}
+
+.yanto h5 {
+   text-align: center;
+}
+.text-align{
+   font-weight: bold;
+   margin-top: 20px;
+}
+
+.tata {
+   font-size: 20px;
+}
+
+.tata span{
+   color: red;
+}
+
+.services {
+  padding: 60px;
+  text-align: center;
+}
+
+.sub-title {
+  color: #2e2c2c;
+  margin-bottom: 40px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.service-item {
+  background: #f1f1f1;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: auto auto auto; 
+  gap: 30px; 
+  justify-content: space-around;
+}
+
+/* .gallery img {
+  width: 100%;
+  max-width: 400px; 
+  height: 250px;
+  border-radius: 10px;
+} */
